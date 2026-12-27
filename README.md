@@ -1,6 +1,6 @@
-# Yite Labs Skills
+# Ben Kite: Claude skills
 
-A library of Claude Skills built by Yite Labs. Each one runs a focused working session that asks sharp questions and hands back a concrete next move, rather than a wall of generic advice.
+A library of Claude Skills built by [Ben Kite](https://www.yitelabs.co/#tinkering). Each one runs a focused working session that asks sharp questions and hands back a concrete next move, rather than a wall of generic advice.
 
 ## What's a skill
 
@@ -14,14 +14,16 @@ A skill is a folder with a `SKILL.md` inside. The Markdown is the source of trut
 
 ## Installing a skill
 
-Grab the packaged `.skill` file from the [Releases](../../releases) page and add it through the skills interface in Claude. Don't install the `.skill` files from the source tree if they aren't there, the tree holds source, releases hold the installable build.
+1. Download this repo (green **Code** button, then **Download ZIP**) and unzip it.
+2. Zip the skill's folder on its own, for example `yite-labs-help-me-on-ai-journey`.
+3. Upload that zip in Claude's skills settings.
 
 ## Editing a skill
 
-Edit the `SKILL.md` in the relevant folder. To produce an installable build afterwards, package the folder into a `.skill` and attach it to a new release.
+Edit the `SKILL.md` in the relevant folder. To produce an installable build, zip the folder.
 
 ## Conventions
 
 - One folder per skill. The folder name matches the skill's `name` in its frontmatter.
-- Source lives in the tree as `SKILL.md`. Packaged `.skill` files live on releases.
+- Source lives in the tree as `SKILL.md`.
 - Australian English. Plain language. No consultant-speak.
