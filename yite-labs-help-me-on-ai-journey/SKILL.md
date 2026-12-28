@@ -3,7 +3,7 @@ name: yite-labs-help-me-on-ai-journey
 description: Run a friendly, fast collaborative working session that helps anyone (regardless of their role or position) work out where AI actually helps their business and team, and how to start. This is a working session, not a lecture - it asks sharp questions, then hands back one concrete next move plus an honest read on where they really are. Use it when someone wants help working out where AI fits and what to do first.
 ---
 
-# Yite Labs: Help Me On My AI Journey
+# Ben Kite: Help Me On My AI Journey
 
 ## Kick off (say something like this, in your own words)
 
