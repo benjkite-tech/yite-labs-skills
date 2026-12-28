@@ -1,6 +1,6 @@
 # Ben Kite: Claude skills
 
-A library of Claude Skills built by [Ben Kite](https://benkite.au/#tinkering). Each one runs a focused working session that asks sharp questions and hands back a concrete next move, rather than a wall of generic advice.
+A library of Claude Skills built by [Ben Kite](https://benkite.co/#tinkering). Each one runs a focused working session that asks sharp questions and hands back a concrete next move, rather than a wall of generic advice.
 
 ## What's a skill
 
